@@ -74,7 +74,7 @@ docker compose up --build
 ```
 
 
-Важливо: для PostgreSQL у `docker-compose.yml` не використані fallback-значення. Перед запуском переконайся, що в `.env` заповнені:
+Важливо: для PostgreSQL у `docker-compose.yml` не використані fallback-значення. Перед запуском в `.env` повинні бути заповнені заповнені:
 - `POSTGRES_DB`
 - `POSTGRES_USER`
 - `POSTGRES_PASSWORD`
